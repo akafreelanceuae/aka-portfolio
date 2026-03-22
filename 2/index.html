@@ -1,0 +1,58 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Coin Flip Simulation</title>
+    <link rel="stylesheet" href="../styles.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+</head>
+<body>
+    <div class="container">
+        <h1>Coin Flip Simulation</h1>
+        <p class="subtitle">Test your luck with our realistic coin flipping experience</p>
+
+
+        <div class="coin-cointainer">
+            <div class="coin" id="coin">
+                <div class="coin-face heads>
+                    <i class="fas fa-dollar-sign"></i>
+                </div>
+                <div class="coin-face tails">
+                    <i class="fas fa-dove"></i>
+                </div>
+            </div>
+        </div>
+
+        <div class="controls">
+            <button class="btn btn-flip" id="flip-btn">Flip Coin</button>
+            <button class="btn btn-reset" id="reset-btn">Reset Stats</button>
+        </div>
+
+        <div class="stats-container">
+            <div class="stat">
+                <h3>Total Flips</h3>
+                <p id="total-flips">0</p>
+            </div>
+            <div class="stat">
+                <h3>Heads</h3>
+                <p id="heads-count">0</p>
+            </div>
+            <div class="stat">
+                <h3>Tails</h3>
+                <p id="tails-count">0</p>
+            </div>
+            <div class="stat">
+                <h3>Heads Percentage</h3>
+                <p id="heads-percentage">0%</p>
+            </div>
+
+            <div class="history">
+                <h3>Flip History</h3>
+                <div id="history-list"></div>
+            </div>
+        </div>
+    </div>
+    <script src="script.js"></script>
+</body>
+</html>
